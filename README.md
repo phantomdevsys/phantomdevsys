@@ -81,10 +81,6 @@ We build high-availability autonomous systems, quantitative trading software, an
   </tr>
 </table>
 
-<p align="center">
-  <video src="assets/showcase.mp4" width="100%" controls autoplay loop muted playsinline style="border-radius: 12px; box-shadow: 0 0 25px rgba(0, 229, 255, 0.3);"></video>
-</p>
-
 ---
 
 <h3 align="center">👾 Languages & Tools I Have Placed My Hands On</h3>
